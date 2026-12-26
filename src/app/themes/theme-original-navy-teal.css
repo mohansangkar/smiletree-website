@@ -1,0 +1,21 @@
+/* Original theme: navy and teal, sampled from the SmileTree logo. */
+@theme {
+  /* Brand palette, taken from the SmileTree logo */
+  --color-ink-950: #04142c;
+  --color-ink-900: #072146;
+  --color-ink-800: #0e2f5e;
+  --color-ink-700: #1f416f;
+  --color-ink-100: #e6ebf3;
+  --color-ink-50: #f3f6fa;
+
+  --color-brand-500: #15d1a8;
+  --color-brand-400: #3fdcb9;
+  --color-brand-600: #0fa888;
+  --color-brand-700: #0b7d66; /* teal text on white (AA contrast) */
+  --color-brand-100: #d3f7ee;
+  --color-brand-50: #ecfcf8;
+
+  --color-sand-50: #fbfaf7;
+
+  --color-logo-accent: #15d1a8;
+}

@@ -1,0 +1,24 @@
+/*
+ * Evergreen & Sand: a warmer, calmer alternative.
+ * Deep evergreen (the "tree") with a warm apricot accent and sand backgrounds.
+ * The logo keeps its own teal through --color-logo-accent.
+ */
+@theme {
+  --color-ink-950: #0a201c;
+  --color-ink-900: #123a33;
+  --color-ink-800: #1b4a42;
+  --color-ink-700: #2c5d54;
+  --color-ink-100: #e3ece9;
+  --color-ink-50: #f2f6f4;
+
+  --color-brand-400: #f6bd7f;
+  --color-brand-500: #f2a35e;
+  --color-brand-600: #e0853a;
+  --color-brand-700: #a3561a; /* accent text on white (AA contrast) */
+  --color-brand-100: #fde8d3;
+  --color-brand-50: #fef6ee;
+
+  --color-sand-50: #faf6f0;
+
+  --color-logo-accent: #15d1a8;
+}
