@@ -47,7 +47,7 @@ export default async function TreatmentPage({ params }: PageProps<"/treatments/[
             </div>
           </div>
           
-          <Image src="/images/treatment.jpg" alt='${t.short}' width={600} height={720} className="aspect-[4/3] rounded-[2rem] object-cover"></Image>
+          <Image src="/images/treatment.webp" alt={t.short} width={600} height={720} className="aspect-[4/3] rounded-[2rem] object-cover"></Image>
         </div>
       </section>
 

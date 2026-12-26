@@ -70,7 +70,7 @@ export function Hero() {
           </div>
         </div>
         <div className="relative">
-          <Image src="/images/patientwithdentist.jpg" alt="Happy patient with dentist" width={600} height={720} className="aspect-[4/5] rounded-[2.5rem] shadow-xl object-cover"></Image>
+          <Image src="/images/patientwithdentist.webp" alt="Happy patient with dentist" width={600} height={720} loading="eager" fetchPriority="high" className="aspect-[4/5] rounded-[2.5rem] shadow-xl object-cover"></Image>
           <div className="card absolute -bottom-6 -left-4 flex items-center gap-3 px-5 py-4 sm:-left-10">
             <span className="grid size-11 place-items-center rounded-full bg-brand-500 text-ink-900">
               <Icon name="check" className="size-6" />

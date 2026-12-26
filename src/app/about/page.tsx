@@ -26,7 +26,7 @@ export default function AboutPage() {
 
       <section className="py-16 md:py-24">
         <div className="container-x grid items-center gap-12 md:grid-cols-2">
-          <Image src="/images/clinicwaitingroom.jpg" alt="Our story" width={600} height={720} className="aspect-[4/3] rounded-[2rem] object-cover"></Image>
+          <Image src="/images/clinicwaitingroom.webp" alt="Our story" width={600} height={720} className="aspect-[4/3] rounded-[2rem] object-cover"></Image>
           <div>
             <p className="eyebrow">Our story</p>
             <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">A dentist visit that feels different</h2>
@@ -82,7 +82,7 @@ export default function AboutPage() {
               ))}
             </dl>
           </div>
-          <Image src="/images/dentistteam.jpg" alt="Our team" width={600} height={720} loading="lazy" className="aspect-[4/3] rounded-[2rem] object-cover"></Image>
+          <Image src="/images/dentistteam.webp" alt="Our team" width={600} height={720} loading="lazy" className="aspect-[4/3] rounded-[2rem] object-cover"></Image>
         </div>
       </section>
 
